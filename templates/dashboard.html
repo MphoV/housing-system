@@ -1,0 +1,38 @@
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+<div class="sidebar">
+    <h2>🏠 Housing</h2>
+    <a href="/">Dashboard</a>
+    <a href="/apply/">Apply</a>
+    <a href="#">Track</a>
+    <a href="#">Notifications</a>
+    <a href="#">Profile</a>
+</div>
+
+<div class="main">
+
+    <h1>Welcome, Thabo 👋</h1>
+
+    <div class="card">
+        <h3>Application Status</h3>
+        <p><b>✔ IN PROGRESS</b></p>
+
+        <div class="progress">
+            <div class="progress-bar"></div>
+        </div>
+
+        <p>Submitted → Verified → Waiting → Done</p>
+    </div>
+
+    <div class="card">
+        <button class="btn">Track Application</button>
+        <button class="btn">Upload Documents</button>
+    </div>
+
+    <div class="card">
+        <h3>Notifications</h3>
+        <p>🔔 Your application is being reviewed</p>
+    </div>
+
+</div>

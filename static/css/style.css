@@ -1,0 +1,104 @@
+/* GENERAL */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    display: flex;
+
+    background: url("/static/images/news1.jpg") no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 220px;
+    background: #0a3d62;
+    color: white;
+    height: 100vh;
+    padding: 20px;
+    position: fixed;
+}
+
+.sidebar h2 {
+    margin-bottom: 30px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    margin: 15px 0;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.sidebar a:hover {
+    color: #1abc9c;
+}
+
+/* MAIN CONTENT */
+.main {
+    margin-left: 240px;
+    padding: 30px;
+    width: 100%;
+}
+
+/* CARDS */
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* BUTTONS */
+.btn {
+    background: #1abc9c;
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.btn:hover {
+    background: #16a085;
+}
+
+/* PROGRESS BAR */
+.progress {
+    background: #ddd;
+    height: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    width: 40%;
+    background: linear-gradient(90deg, #3498db, #1abc9c);
+    animation: load 2s ease-in-out;
+}
+
+@keyframes load {
+    from { width: 0; }
+    to { width: 40%; }
+}
+
+/* FORM */
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+.main {
+    margin-left: 240px;
+    padding: 30px;
+    width: 100%;
+
+    background: rgba(255, 255, 255, 0.85);
+    min-height: 100vh;
+}
